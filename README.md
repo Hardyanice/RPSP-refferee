@@ -1,4 +1,4 @@
-Rock Paper Scissors Plus — Agent-Based Game (Google ADK)
+## Rock Paper Scissors Plus — Agent-Based Game (Google ADK)
 📌 Overview
 
 This project implements Rock Paper Scissors Plus, an interactive command-line game powered by a Google ADK LLM agent.
@@ -6,7 +6,7 @@ The system cleanly separates deterministic game logic from agent-driven narratio
 
 The agent acts as a referee, responsible for explaining rules, narrating rounds, and commenting on scores, while the core game mechanics are handled programmatically.
 
-🎯 Key Objectives (as per assignment)
+### 🎯 Key Objectives (as per assignment)
 
 Build an agent-based system using Google ADK
 
@@ -20,7 +20,7 @@ Avoid embedding game rules inside the LLM
 
 ✅ All objectives are met.
 
-🧠 Architecture Overview
+### 🧠 Architecture Overview
 1. Game Logic Layer (Deterministic)
 
 Implemented entirely in Python:
@@ -59,7 +59,7 @@ Maintaining conversational context via session memory
 
 The agent never modifies state or rules.
 
-🛠️ Tools & Rule Engine
+### 🛠️ Tools & Rule Engine
 
 Explicit rule functions are defined, including:
 
@@ -79,7 +79,7 @@ Prevent hallucinated or incorrect outcomes
 
 The agent is instructed to rely on these rules for narration context.
 
-🔁 Session Management
+### 🔁 Session Management
 
 Uses InMemorySessionService
 
@@ -93,11 +93,11 @@ Round progression
 
 Ensures continuity across turns
 
-⚠️ LLM Reliability 
+### ⚠️ LLM Reliability 
 
 Gemini Flash models can occasionally return 503 (Service Unavailable) errors due to load.
 
-▶️ How to Run
+### ▶️ How to Run
 1. Prerequisites
 
 - Python 3.10+
